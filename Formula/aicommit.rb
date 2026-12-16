@@ -1,28 +1,28 @@
 class Aicommit < Formula
   desc "AI-generated git commit messages"
   homepage "https://github.com/suenot/aicommit"
-  version "0.1.144"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/suenot/aicommit/releases/download/v0.1.144/aicommit-macos-aarch64"
-      sha256 "2b5d3ca66add906dd81e11468babca6d57744a8588095c2b930c46699fbec3cc"
+      url "https://github.com/suenot/aicommit/releases/download/v0.2.0/aicommit-macos-aarch64"
+      sha256 "ed7a0e5589dbe9e444e78aa392e3e619fc44ba38f121881d9152f9817060647a"
     end
     on_intel do
-      url "https://github.com/suenot/aicommit/releases/download/v0.1.144/aicommit-macos-x86_64"
-      sha256 "c72dede95f8b9fe1603fec4c3fa8281dc7111ed0d83d7b6dce687d64059249ec"
+      url "https://github.com/suenot/aicommit/releases/download/v0.2.0/aicommit-macos-x86_64"
+      sha256 "1fcdc47e23cb4d1bb28cf8fc1532fb27afc1a75d1977b490c006a2967ca4a1c7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/suenot/aicommit/releases/download/v0.1.144/aicommit-linux-aarch64"
-      sha256 "252a2fcd1c97415b0989d65387d1f9d1606b6e113f234c2e09adcf4c16362706"
+      url "https://github.com/suenot/aicommit/releases/download/v0.2.0/aicommit-linux-aarch64"
+      sha256 "3de0f5f68be83d2589c8af23c7a55204b4b6de30bb0dd338c2d6728444bec724"
     end
     on_intel do
-      url "https://github.com/suenot/aicommit/releases/download/v0.1.144/aicommit-linux-x86_64"
-      sha256 "67a6e7456bb80210b8bbc2587406f24152543c27831f837ea01cb1871b453053"
+      url "https://github.com/suenot/aicommit/releases/download/v0.2.0/aicommit-linux-x86_64"
+      sha256 "676f5183b69feea874a5af7068830b9431b7e8a5dada035501ca252d481be056"
     end
   end
 
